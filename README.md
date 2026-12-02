@@ -114,6 +114,7 @@ A collection of awesome companies offering free/discounted plans for eligible st
 
 - [Gumlet](https://www.gumlet.com/startups/) - Gumlet is an all-in-one video infrastructure product that helps you store, transcode, and stream video files. Eligible startups get $10,000 in credits (valid for 12 months) for Gumlet's Growth plan.
 - [Shotstack Startup Program](https://shotstack.io/solutions/startups/) - Shotstack enables startups to build innovative video applications with their cloud-based video-editing API infrastructure. Eligible startups get $5,000 in Shotstack credits (valid for 12 months), technical support, and a community to support their growth.
+- [Meetful Startup Perks](https://meetful.com/perks) - Browser video calls with built-in AI notetaker for Zoom, Google Meet, and Teams, shared workspaces, and native MCP agent tools. Startups get 1 month of Meetful Premium free with no card required, and funded or accelerator-backed teams get 3 months free.
 
 ### Miscellaneous
 
